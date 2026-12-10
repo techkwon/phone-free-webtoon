@@ -4,7 +4,9 @@
 
 보러 가기: https://techkwon.github.io/phone-free-webtoon/
 
-만든 과정 프롬프트: https://techkwon.github.io/phone-free-webtoon/prompts.html (Antigravity에 붙여 넣는 프롬프트 2개)
+만든 과정 프롬프트: https://techkwon.github.io/phone-free-webtoon/prompts.html
+
+만든 과정 영상: https://youtu.be/gWzsQq7K1sw (Antigravity에 붙여 넣는 프롬프트 2개)
 
 ## 조작
 
